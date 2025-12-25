@@ -1,0 +1,1 @@
+# QR_Frontend_Next.js
